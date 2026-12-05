@@ -1,4 +1,14 @@
-﻿
+/*
+ * ============================================================
+ *  Target Experience : 2 Years
+ *  Prepared by       : Shaik Siraj
+ *  Designation       : Software Engineer
+ *  Role              : Full Stack .NET Developer
+ *  Repository        : most-asked-interview-questions
+ * ============================================================
+ */
+
+
 using System;
 
 namespace DSAInterview.Searching
